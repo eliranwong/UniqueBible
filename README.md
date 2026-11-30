@@ -1,6 +1,6 @@
 # **Ready for an Upgrade? Introducing BibleMate AI**
 
-I am immensely proud of what we achieved with the [UniqueBible App](https://github.com/eliranwong/UniqueBible), which has provided a solid, database-driven foundation for examining scriptures for years. However, technology has moved forward—and so have we. To give you a faster, deeper, and more capable study experience, I am pleased to introduce the next generation of upgrades under **[BibleMate AI](https://github.com/eliranwong/biblemate)**: **[BibleMate Web](https://github.com/eliranwong/biblemateweb)** and **[BibleMate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace)**.
+I am immensely proud of what we achieved with the [UniqueBible App](https://github.com/eliranwong/UniqueBible), which has provided a solid, database-driven foundation for examining scriptures for years. However, technology has moved forward—and so have we. To give you a faster, deeper, and more capable study experience, I am pleased to introduce the next generation of upgrades under **[BibleMate AI](https://github.com/eliranwong/biblemate)**: **[BibleMate Desktop](https://github.com/eliranwong/biblematedesktop)** (the latest project, completely rewritten in **Go** with binary files for **Windows**, **macOS**, and **Linux**), **[BibleMate Web](https://github.com/eliranwong/biblemateweb)**, and **[BibleMate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace)**.
 
 To see how far things have come, consider the evolution of the motor car:
 
@@ -8,8 +8,9 @@ To see how far things have come, consider the evolution of the motor car:
 * 🚙 **[BibleMate Web](https://github.com/eliranwong/biblemateweb) is like a modern hybrid** — a traditional web app and the true, more capable successor to UniqueBible App, packed with additional resources, richer study features, and seamlessly integrated AI capabilities.
 * ⚡ **[BibleMate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace) is like a fully electric vehicle** — not a traditional app, but a next-generation workspace built around AI agent orchestration for Bible studies.
 
-Whether you prefer a familiar, full-featured interface or an automated research partner, both options are a major step up from the original UniqueBible App:
+Whether you prefer a native desktop app, a familiar web interface, or an automated research partner, these options are a major step up from the original UniqueBible App:
 
+* **Upgrade to [BibleMate Desktop](https://github.com/eliranwong/biblematedesktop)** *(Latest Project)* if you want a fast, native desktop experience—completely rewritten in the **Go** language, with standalone binary files available for **Windows**, **macOS**, and **Linux**.
 * **Upgrade to [BibleMate Web](https://github.com/eliranwong/biblemateweb)** if you want an all-in-one, traditional web experience that surpasses UniqueBible App in every way—more biblical resources, stronger study tools, and built-in AI assistance right where you read.
 * **Try [BibleMate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace)** if you want to move beyond manual searching—featuring a clean, minimal interface backed by intelligent AI agents that orchestrate database retrieval, uncover historical and linguistic nuances, and apply advanced reasoning to deliver deeper, automated Bible studies.
 
